@@ -1,0 +1,160 @@
+.comments-app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.error {
+  color: #d32f2f;
+  background-color: #fde7e7;
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.error button {
+  background-color: #d32f2f;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 3px;
+  cursor: pointer;
+}
+
+.controls {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.add-comment {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  flex-grow: 1;
+}
+
+.add-comment input,
+.add-comment textarea {
+  padding: 8px;
+  border: 1px solid #e0e0e0;
+  border-radius: 4px;
+  font-family: inherit;
+}
+
+.add-comment textarea {
+  min-height: 60px;
+  resize: vertical;
+}
+
+button {
+  padding: 8px 16px;
+  background-color: #9C27B0;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  font-family: inherit;
+}
+
+button:hover {
+  background-color: #7B1FA2;
+}
+
+button:disabled {
+  background-color: #cccccc;
+  cursor: not-allowed;
+}
+
+.table-container {
+  position: relative;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.no-data {
+  padding: 20px;
+  text-align: center;
+  color: #666;
+}
+
+.comments-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.comments-table th {
+  background-color: #f5f5f5;
+  padding: 12px 10px;
+  text-align: left;
+  font-weight: bold;
+}
+
+.comments-table tr {
+  height: 50px;
+  transition: background-color 0.2s;
+}
+
+.comments-table td {
+  border: 1px solid #e0e0e0;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.selection-area {
+  width: 60px;
+  text-align: center;
+  cursor: pointer;
+  background-color: #f5f5f5;
+  transition: all 0.2s;
+}
+
+.comment-id {
+  font-weight: bold;
+  color: #444;
+  transition: color 0.2s;
+}
+
+/* Стили для выделенной строки */
+.comments-table tr.selected-row {
+  background-color: #9C27B0;
+  color: white;
+}
+
+.comments-table tr.selected-row td {
+  border-color: #7B1FA2;
+}
+
+/* Стили для цифры и области выделения */
+.selected-cell {
+  background-color: #7B1FA2 !important;
+}
+
+.comments-table tr.selected-row .comment-id {
+  color: white;
+}
+
+/* Эффекты при наведении */
+.comments-table tr:hover {
+  background-color: #f0f0f0;
+}
+
+.comments-table tr.selected-row:hover {
+  background-color: #8E24AA;
+}
+
+.comments-table tr.selected-row:hover td {
+  background-color: #8E24AA;
+}
+
+.comments-table td:not(.selection-area):hover {
+  background-color: #f3e5f5;
+}
