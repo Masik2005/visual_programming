@@ -1,0 +1,7 @@
+C:\Users\user\Desktop\8 lab\server\obj\Debug\net7.0\server.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\8 lab\server\obj\Debug\net7.0\server.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\Desktop\8 lab\server\obj\Debug\net7.0\server.AssemblyInfoInputs.cache
+C:\Users\user\Desktop\8 lab\server\obj\Debug\net7.0\server.AssemblyInfo.cs
+C:\Users\user\Desktop\8 lab\server\obj\Debug\net7.0\server.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\8 lab\server\obj\Debug\net7.0\server.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\user\Desktop\8 lab\server\obj\Debug\net7.0\server.MvcApplicationPartsAssemblyInfo.cache

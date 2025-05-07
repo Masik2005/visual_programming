@@ -1,0 +1,26 @@
+# Запрос на получение всех комментариев
+GET http://localhost:5000/api/comments
+Accept: application/json
+
+# Запрос на получение комментария по ID
+GET http://localhost:5000/api/comments/1
+Accept: application/json
+
+# Запрос на добавление нового комментария
+POST http://localhost:5000/api/comments
+Content-Type: application/json
+{
+    "author": "John Doe",
+    "text": "This is a test comment."
+}
+
+# Запрос на обновление комментария по ID
+PUT http://localhost:5000/api/comments/1
+Content-Type: application/json
+{
+    "author": "John Doe",
+    "text": "This is an updated comment."
+}
+
+# Запрос на удаление комментария по ID
+DELETE http://localhost:5000/api/comments/1
